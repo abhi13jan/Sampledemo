@@ -1,3 +1,3 @@
 # Sampledemo
-About sample demo
-Author: Abhilash S Kumar
+About sample demo <br>
+Author: Abhilash S Kumar (updated)
